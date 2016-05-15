@@ -6,6 +6,8 @@
 The following creates and shows a Go To dialog. Once the user enters a line number, the referenced ScintillaNET control will go to that location, the form will close. The Go To instance is no longer required.
 
 ```cs
+	using ScintillaNET_FindReplaceDialog;
+
 	private void GotoButton_Click(object sender, EventArgs e)
 	{
 		GoTo MyGoTo = new GoTo(scintilla1);
