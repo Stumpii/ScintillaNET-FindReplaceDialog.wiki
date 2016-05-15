@@ -21,6 +21,8 @@ The Incremental Search control is a component of the FindReplace class and as su
 Optionally the control can be dropped onto a form (in this case named 'incrementalSearcher1' and hooked directly to a FindReplace instance as shown below. In this case, the control is always visible, so a call to 'ShowIncrementalSearch' is not required.
 
 ```cs
+using ScintillaNET_FindReplaceDialog;
+
     public partial class Form1 : Form
     {
     	// Declare variable for FindReplace dialog
