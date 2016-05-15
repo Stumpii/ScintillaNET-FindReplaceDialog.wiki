@@ -35,42 +35,6 @@ The following declares an instance of FindReplace globablly with reference to a 
 	}
 ```
 
-###Go To Dialog
-The following creates and shows a Go To dialog. Once the user enters a line number, the referenced ScintillaNET control will go to that location, the form will close. The Go To instance is no longer required.
-
-```cs
-	private void GotoButton_Click(object sender, EventArgs e)
-	{
-		GoTo MyGoTo = new GoTo(scintilla1);
-		MyGoTo.ShowGoToDialog();
-	}
-```
-
-###Incremental Search
-The Incremental Search control is a component of the FindReplace class and as such, creating an instance of the FindReplace class gives the ability to show the Incremental Search control within the ScintillaNET control (actually infront of it). All that is required is to call the specific method to show the control as below.
-
-```cs
-	MyFindReplace.ShowIncrementalSearch();
-```
-
-Optionally the control can be dropped onto a form (in this case named 'incrementalSearcher1' and hooked directly to a FindReplace instance as shown below. In this case, the control is always visible, so a call to 'ShowIncrementalSearch' is not required.
-
-```cs
-    public partial class Form1 : Form
-    {
-    	// Declare variable for FindReplace dialog
-        FindReplace MyFindReplace;
-
-		public Form1()
-        {
-            InitializeComponent();
-
-			MyFindReplace = new FindReplace(scintilla1);
-			incrementalSearcher1.FindReplace = MyFindReplace;
-        }
-	}
-```
-
 ###Keyboard Shortcuts
 It is handy to unclude keyboard shortcuts normally used in text editors. In the example below, the KeyDown event of a ScintillaNET control is used. If a keypress is used, it is suppressed, preventing ScintillaNET from receiving and displaying the character.
 
