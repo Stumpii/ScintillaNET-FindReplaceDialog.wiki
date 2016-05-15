@@ -1,10 +1,10 @@
-#Find Dialog
+## Find Dialog
 [[images/Find-Dialog.png|alt=Find Dialog]]
 
-#Replace Dialog
+## Replace Dialog
 [[images/Replace-Dialog.png|alt=Replace Dialog]]
 
-#Find/Replace Dialog Options
+## Find/Replace Dialog Options
 Show recent search history:
 
 [[images/Find-History.png|alt=Find History]]
