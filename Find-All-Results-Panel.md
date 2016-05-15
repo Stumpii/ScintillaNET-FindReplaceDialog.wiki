@@ -12,6 +12,8 @@ The picture below shows the results panel at the bottom of the form showing resu
 The FindReplace class raises an event when a Find All command is executed. The event contains all the locations of the found text. Passing the event data to the Find All Results Panel causes it to populate with the line number and the line text for each found item. To enable the Scintilla to jump to the item when click on the in the results, the Find All Results instance is given a reference to the control.
 
 ```cs
+using ScintillaNET_FindReplaceDialog;
+
         public Form1()
         {
             InitializeComponent();
