@@ -10,6 +10,8 @@ using ScintillaNET_FindReplaceDialog;
 The following declares an instance of FindReplace globablly with reference to a ScintillaNET control.
 
 ```cs
+using ScintillaNET_FindReplaceDialog;
+
     public partial class Form1 : Form
     {
     	// Declare variable for FindReplace dialog
@@ -46,6 +48,8 @@ The following shortcuts are used:
 - CTRL+G - Show Go To Dialog
 
 ```cs
+using ScintillaNET_FindReplaceDialog;
+
 	private void scintilla1_KeyDown(object sender, KeyEventArgs e)
 	{
 		if (e.Control && e.KeyCode == Keys.F)
