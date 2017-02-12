@@ -86,7 +86,7 @@ using ScintillaNET_FindReplaceDialog;
 		}
 		else if (e.Control && e.KeyCode == Keys.G)
 		{
-			GoTo MyGoTo = new GoTo(scintilla1);
+			GoTo MyGoTo = new GoTo((Scintilla)sender);
 			MyGoTo.ShowGoToDialog();
 			e.SuppressKeyPress = true;
 		}
