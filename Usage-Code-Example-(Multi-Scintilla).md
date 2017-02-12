@@ -28,8 +28,8 @@ using ScintillaNET_FindReplaceDialog;
 
             // Tie in Scintilla events
             scintilla1.KeyDown += genericScintilla_KeyDown;
-            scintilla1.Enter += genericScintilla_Enter;
             scintilla2.KeyDown += genericScintilla_KeyDown;
+            scintilla1.Enter += genericScintilla_Enter;
             scintilla2.Enter += genericScintilla_Enter;
         }
 
