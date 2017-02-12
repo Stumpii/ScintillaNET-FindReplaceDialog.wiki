@@ -23,21 +23,26 @@ using ScintillaNET_FindReplaceDialog;
 
             // Create instance of FindReplace with reference to a ScintillaNET control.
             MyFindReplace = new FindReplace(scintilla1);
+            // Tie in FindReplace event
+            MyFindReplace.KeyPressed += MyFindReplace_KeyPressed
 
-            scintilla1.KeyDown += scintilla1_KeyDown;
-	    scintilla1.Enter += scintilla1_Enter;
+            // Tie in Scintilla events
+            scintilla1.KeyDown += genericScintilla_KeyDown;
+            scintilla1.Enter += genericScintilla_Enter;
+            scintilla2.KeyDown += genericScintilla_KeyDown;
+            scintilla2.Enter += genericScintilla_Enter;
         }
 
-		private void FindButton_Click(object sender, EventArgs e)
-		{
-			MyGoTo.ShowFind();
-		}
+        private void FindButton_Click(object sender, EventArgs e)
+        {
+            MyGoTo.ShowFind();
+        }
 
-		private void ReplaceButton_Click(object sender, EventArgs e)
-		{
-			MyGoTo.ShowReplace();
-		}
-	}
+        private void ReplaceButton_Click(object sender, EventArgs e)
+        {
+            MyGoTo.ShowReplace();
+        }
+    }
 ```
 
 ###Keyboard Shortcuts
@@ -55,7 +60,7 @@ The following shortcuts are used:
 ```cs
 using ScintillaNET_FindReplaceDialog;
 
-	private void scintilla1_KeyDown(object sender, KeyEventArgs e)
+	private void genericScintilla_KeyDown(object sender, KeyEventArgs e)
 	{
 		if (e.Control && e.KeyCode == Keys.F)
 		{
@@ -84,15 +89,20 @@ using ScintillaNET_FindReplaceDialog;
 		}
 		else if (e.Control && e.KeyCode == Keys.G)
 		{
-			GoTo MyGoTo = new GoTo(scintilla1);
+			GoTo MyGoTo = new GoTo((Scintilla)sender);
 			MyGoTo.ShowGoToDialog();
 			e.SuppressKeyPress = true;
 		}
 	}
 
+        private void genericScintilla_Enter(object sender, EventArgs e)
+        {
+            myFindReplace.Scintilla = (Scintilla)sender;
+        }
+
         private void MyFindReplace_KeyPressed(object sender, KeyEventArgs e)
         {
-            scintilla1_KeyDown(sender, e);
+            genericScintilla_KeyDown(sender, e);
         }
 
 ```
