@@ -23,6 +23,9 @@ using ScintillaNET_FindReplaceDialog;
 
             // Create instance of FindReplace with reference to a ScintillaNET control.
             MyFindReplace = new FindReplace(scintilla1);
+
+            scintilla1.KeyDown += scintilla1_KeyDown;
+	    scintilla1.Enter += scintilla1_Enter;
         }
 
 		private void FindButton_Click(object sender, EventArgs e)
