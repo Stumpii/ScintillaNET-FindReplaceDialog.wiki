@@ -29,17 +29,7 @@ using ScintillaNET_FindReplaceDialog;
             // Tie in Scintilla event
             scintilla1.KeyDown += scintilla1_KeyDown;
         }
-
-		private void FindButton_Click(object sender, EventArgs e)
-		{
-			MyGoTo.ShowFind();
-		}
-
-		private void ReplaceButton_Click(object sender, EventArgs e)
-		{
-			MyGoTo.ShowReplace();
-		}
-	}
+    }
 ```
 
 ###Keyboard Shortcuts
