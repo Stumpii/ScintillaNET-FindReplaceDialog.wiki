@@ -24,7 +24,8 @@ using System.Windows.Forms;
             InitializeComponent();
 
             // Create instance of FindReplace with reference to a ScintillaNET control.
-            MyFindReplace = new FindReplace(scintilla1);
+            MyFindReplace = new FindReplace(scintilla1); // For WinForms
+            MyFindReplace = new FindReplace(scintilla1.Scintialla); // For WPF
             // Tie in FindReplace event
             MyFindReplace.KeyPressed += MyFindReplace_KeyPressed
 
