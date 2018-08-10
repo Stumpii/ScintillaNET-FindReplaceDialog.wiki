@@ -11,6 +11,7 @@ The following declares an instance of FindReplace globablly with reference to a 
 
 ```cs
 using ScintillaNET_FindReplaceDialog;
+using System.Windows.Forms;
 
     public partial class Form1 : Form
     {
