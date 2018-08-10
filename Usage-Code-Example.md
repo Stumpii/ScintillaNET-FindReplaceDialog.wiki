@@ -47,7 +47,7 @@ The following shortcuts are used:
 ```cs
 using ScintillaNET_FindReplaceDialog;
 
-	private void scintilla1_KeyDown(object sender, KeyEventArgs e)
+	private void scintilla1_KeyDown(object sender, System.Windows.Forms.KeyEventArgs e)
 	{
 		if (e.Control && e.KeyCode == Keys.F)
 		{
@@ -82,7 +82,7 @@ using ScintillaNET_FindReplaceDialog;
 		}
 	}
 
-        private void MyFindReplace_KeyPressed(object sender, KeyEventArgs e)
+        private void MyFindReplace_KeyPressed(object sender, System.Windows.Forms.KeyEventArgs e)
         {
             scintilla1_KeyDown(sender, e);
         }
