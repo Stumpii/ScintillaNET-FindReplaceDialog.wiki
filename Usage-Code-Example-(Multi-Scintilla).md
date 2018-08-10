@@ -3,6 +3,7 @@ Here is an example how to integrate multiple ScintillaNET controls (for example 
 2. Add the following to the top of the file in which you will be using the library:
 ```cs
 using ScintillaNET_FindReplaceDialog;
+using System.Windows.Forms; // For WPF only
 ```
 
 ###Find & Replace Dialog
