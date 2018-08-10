@@ -3,6 +3,7 @@ Here are some examples how to integrate with ScintillaNET. For all steps, you wi
 2. Add the following to the top of the file in which you will be using the library:
 ```cs
 using ScintillaNET_FindReplaceDialog;
+using System.Windows.Forms; // For WPF only
 ```
 
 ###Find & Replace Dialog
