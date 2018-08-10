@@ -33,12 +33,12 @@ using ScintillaNET_FindReplaceDialog;
             scintilla2.Enter += genericScintilla_Enter;
         }
 
-        private void FindButton_Click(object sender, EventArgs e)
+        private void FindButton_Click(object sender, System.Windows.Forms.EventArgs e)
         {
             MyGoTo.ShowFind();
         }
 
-        private void ReplaceButton_Click(object sender, EventArgs e)
+        private void ReplaceButton_Click(object sender, System.Windows.Forms.EventArgs e)
         {
             MyGoTo.ShowReplace();
         }
@@ -60,7 +60,7 @@ The following shortcuts are used:
 ```cs
 using ScintillaNET_FindReplaceDialog;
 
-	private void genericScintilla_KeyDown(object sender, KeyEventArgs e)
+	private void genericScintilla_KeyDown(object sender, System.Windows.Forms.KeyEventArgs e)
 	{
 		if (e.Control && e.KeyCode == Keys.F)
 		{
@@ -95,12 +95,12 @@ using ScintillaNET_FindReplaceDialog;
 		}
 	}
 
-        private void genericScintilla_Enter(object sender, EventArgs e)
+        private void genericScintilla_Enter(object sender, System.Windows.Forms.EventArgs e)
         {
             myFindReplace.Scintilla = (Scintilla)sender;
         }
 
-        private void MyFindReplace_KeyPressed(object sender, KeyEventArgs e)
+        private void MyFindReplace_KeyPressed(object sender, System.Windows.Forms.KeyEventArgs e)
         {
             genericScintilla_KeyDown(sender, e);
         }
